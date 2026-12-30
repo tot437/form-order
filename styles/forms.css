@@ -1,0 +1,64 @@
+body {
+  background-image: url("images.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: rgb(4, 31, 4);
+  font-family: Roboto;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+button {
+  background-color: red;
+  width: 50px;
+  height: 75px;
+  border-radius: 50%;
+  position: fixed;
+  bottom: 1px;
+  right: 5px;
+}
+
+button:hover {
+  background-color: yellow;
+  color: red;
+  width: 49px;
+  height: 70px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: rgb(4, 31, 4);
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.6;
+  box-sizing: border-box;
+  resize: vertical;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.submit {
+  background-color: red;
+  color: white;
+}
+
+.submit:hover {
+  background-color: red;
+  width: 50px;
+  height: 75px;
+  border-radius: 50%;
+}

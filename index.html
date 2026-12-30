@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+  <link rel="stylesheet" href="./styles/forms.css">
+  <script src="./scripts/form.js" defer></script>
+  <script src="./scripts/data.js" defer></script>
+</head>
+
+<body>
+  <form id="loginForm">
+    <h1>Order form</h1>
+
+    <label for="name">Full name</label>
+    <input id="name" type="text" class="name" placeholder="enter full name" required>
+
+    <label for="phone">enter your conect number</label>
+    <input id="phone" type="text" class="phone" placeholder="enter your number phone to conect" required>
+
+    <label for="message">enter your addres to delivery</label>
+    <textarea id="message" placeholder="enter your addres to delivery arrived" class="message" required></textarea>
+
+    <label for="order">enter your order datails</label>
+    <textarea id="order" placeholder="enter your Requested product data" class="order" required></textarea>
+
+    <label for="price">cloose Shipping prices</label>
+    <select id="price" class="price">
+      <option value="القاهرة 65ج"> القاهرة 65ج </option>
+      <option value="الجيزة 65ج"> الجيزة 65ج </option>
+      <option value="شرم الشيخ 125ج"> شرم الشيخ 125ج </option>
+      <option value="الاسكندرية 80ج"> الاسكندرية 80ج </option>
+      <option value="وجه بحرى 80ج"> وجه بحرى 80ج </option>
+      <option value="وجه قبلي 90ج"> وجه قبلي 90ج </option>
+      <option value="مرسى مطروح 90ج"> مرسى مطروح 90ج </option>
+      <option value="الوادي الجديد 95ج"> الوادي الجديد 95ج </option>
+    </select>
+
+    <input id="submit" class="submit" type="submit" value="Submit">
+  </form>
+  <p id="statusMessage"></p>
+</body>
+
+</html>
